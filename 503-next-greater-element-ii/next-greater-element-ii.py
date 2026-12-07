@@ -3,21 +3,20 @@ class Solution(object):
         stack=[]
         n=len(nums)
         res=[-1] * n
-
-        for i in range(n*2):
-            index=i%n
-
-            while stack and nums[stack[-1]] < nums[index]:
-                j=stack.pop()
-                res[j]=nums[index]
-            
-            if i < n :
-                stack.append(index)
+        for i in range(2*n):
+            idx = i %n
+            while stack and nums[idx] > nums[stack[-1]]:
+                top = stack.pop()
+                res[top] = nums[idx]
+            if i < n:
+                stack.append(idx)
         return res
 
-
         
-            
+        
+        
+
+
 
 
         
