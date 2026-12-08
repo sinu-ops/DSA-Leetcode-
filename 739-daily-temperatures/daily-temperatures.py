@@ -3,11 +3,17 @@ class Solution(object):
         stack=[]
         n=len(temperatures)
         res=[0]*n
-        for i,t in enumerate(temperatures):
-            while stack and t > stack[-1][0]:
-                stackT,stackIdx=stack.pop()
-                res[stackIdx]=(i-stackIdx)
-            stack.append([t,i])
+        for i in range(n):
+            while stack and temperatures[i] > temperatures[stack[-1]]:
+                top=stack.pop()
+                res[top]=i-top
+
+            stack.append(i)
+            
+
+
+
+        
                 
 
 
