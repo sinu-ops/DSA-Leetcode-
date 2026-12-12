@@ -1,28 +1,19 @@
 class Solution(object):
     def isValid(self, s):
         stack=[]
-        mapping={
-            ")" : "(",
-            "]" : "[",
-            "}" : "{"
+        pairs={
+            ")":"(",
+            "}":"{",
+            "]":"["
         }
         for i in s:
-            if i in "{[(":
-                stack.append(i)
-            else:
-                if not stack or stack[-1] != mapping[i]:
+            if i in pairs:
+                if not stack or stack[-1] != pairs[i]:
                     return False
                 stack.pop()
-        return len(stack) == 0
-            
-        
-
-
-
-
-                
-        
-        
+            else:
+                stack.append(i)
+        return len(stack) ==0
 
         
         
