@@ -1,16 +1,12 @@
 class Solution(object):
     def removeDuplicates(self, s):
         stack=[]
-        for char in s:
-            if stack and stack[-1] == char :
+        n=len(s)
+        for i in s:
+            if stack and  i == stack[-1]:
                 stack.pop()
-
             else:
-                stack.append(char)
-
+                stack.append(i)
+           
+            
         return "".join(stack)
-
-
-
-        
-        
