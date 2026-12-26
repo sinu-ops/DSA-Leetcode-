@@ -1,20 +1,15 @@
 class Solution(object):
     def moveZeroes(self, nums):
         L=0
-        for R in range(len(nums)):
-            if nums[R] !=0:
-                nums[L],nums[R]=nums[R],nums[L]
+        for i in range(len(nums)):
+            if nums[i] != 0:
+                nums[i],nums[L] =nums[L],nums[i]
                 L+=1
-        return nums
-
-
-        
-      
-            
-      
-
 
 
 
       
+             
+
+       
         
