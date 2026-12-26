@@ -1,11 +1,13 @@
 class Solution(object):
     def missingNumber(self, nums):
-        nums.sort()
         n=len(nums)
-        for i in range(0,n+1):
-            if i in nums:
-                i +=1
-            else:
-                return i
+        actual_sum=sum(nums)
+        expected_sum=n*(n+1) / 2
+        return expected_sum-actual_sum
+        
+
+
+
+        
         
         
