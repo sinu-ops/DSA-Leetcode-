@@ -1,7 +1,7 @@
 class Solution(object):
     def removeDuplicates(self, nums):
         n=len(nums)
-        if len(nums)==0:
+        if n==0:
             return 0
         k=1
         for i in range(1,n):
@@ -10,7 +10,7 @@ class Solution(object):
                 k +=1
         return k
 
-
+ 
 
         
 
