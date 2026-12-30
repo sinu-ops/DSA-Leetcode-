@@ -1,20 +1,17 @@
 class Solution(object):
     def rearrangeArray(self, nums):
-        """
-        :type nums: List[int]
-        :rtype: List[int]
-        """
-        result=[0]*len(nums)
-        i=0
-        j=1
-        for num in nums:
-            if num>=0:
-                result[i]=num
-                i+=2
+        pos=0
+        neg=1
+        result=[0] * len(nums)
+        for i in range(len(nums)):
+            if nums[i] >0:
+                result[pos] = nums[i]
+                pos+=2
             else:
-                result[j]=num
-                j+=2
-        return result       
+              
+                result[neg] = nums[i]
+                neg +=2 
+        return result        
         
 
         
